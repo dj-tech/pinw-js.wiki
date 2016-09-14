@@ -1,0 +1,2 @@
+Welcome to the pinw-js wiki!
+Based on pinw-js, pinw and ScratchX (coming soon)!
